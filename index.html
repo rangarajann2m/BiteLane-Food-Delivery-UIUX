@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5e6d6">
+<title>BiteLane — Food Delivery App Prototype</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="studio-header">
+ <a class="studio-brand" href="#" id="resetHome"><span class="brand-icon" id="brandIcon"></span><span>BiteLane <small>Design studio</small></span></a>
+ <div class="header-right"><span class="header-label"><i></i> Interactive prototype</span><button class="reset" id="reset">Reset demo</button></div>
+</header>
+<main class="stage">
+ <section class="case" aria-label="Design presentation">
+  <div class="kicker"><span></span> PRODUCT DESIGN / 01</div>
+  <h1>Food delivery,<br><em>made simple.</em></h1>
+  <p class="intro">A warm, mobile-first ordering experience. Explore the complete journey from discovering a meal to tracking its delivery.</p>
+  <div class="flow-heading"><span>EXPLORE THE FLOW</span><span>01 — 05</span></div>
+  <div class="flow" id="flow"></div>
+  <div class="tokens"><div class="token-heading">DESIGN SYSTEM</div><div class="swatches"><span style="--sw:#e44832" title="Tomato"></span><span style="--sw:#f7d493" title="Saffron"></span><span style="--sw:#fff6e9" title="Cream"></span><span style="--sw:#2b201d" title="Espresso"></span><b>Warm neutrals</b></div></div>
+ </section>
+ <section class="preview" aria-label="Mobile app preview">
+  <div class="orbit o1"></div><div class="orbit o2"></div><div class="orbit o3"></div>
+  <div class="preview-label"><span class="tiny-phone"></span> MOBILE PREVIEW</div>
+  <div class="phone">
+   <div class="phone-inner">
+    <div class="statusbar"><span>9:41</span><div class="camera"></div><span class="status-icons" id="statusIcons"></span></div>
+    <div id="app" class="app" aria-live="polite"></div>
+    <div class="home-indicator"></div>
+   </div>
+  </div>
+  <div class="preview-caption" id="caption">01 / Discover</div>
+ </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
